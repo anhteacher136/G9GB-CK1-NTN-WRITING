@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing Quest 9 · Mrs. Anh</title>
+<meta name="description" content="33 câu luyện viết tự luận Tiếng Anh 9 Global Success.">
+<style>
+:root{color-scheme:light;--ink:#142e2c;--muted:#4d645f;--line:#c8d9cf;--paper:#fffefa;--base:#ebf2ec;--jade:#095b49;--deep:#103b34;--yellow:#f9dc79;--good:#165940;--bad:#8f332d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+button,input,textarea{font:inherit}
+button,a{touch-action:manipulation}
+button{cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:.62rem .9rem;font-weight:650}
+button:hover:not(:disabled){border-color:var(--jade);background:#e6f2eb}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #d28724;outline-offset:3px}
+header{background:var(--deep);color:white}
+.top{max-width:1152px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem clamp(1rem,4vw,2rem);border-bottom:1px solid #4d6e61}
+.brand{font-weight:750}
+.top a{color:#fff;text-underline-offset:4px;font-size:.92rem}
+.hero{max-width:1152px;margin:auto;padding:2.35rem clamp(1rem,4vw,2rem) 2.8rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.hero small{font-size:.9rem;color:#c6e1d1;font-weight:650}
+h1,h2,p{margin:0}
+h1{font:700 clamp(2.35rem,6.4vw,4.5rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:.35rem 0 .65rem}
+.hero p{color:#e6efe9}
+.seal{display:grid;place-items:center;min-width:124px;aspect-ratio:1;border:1px solid #85aa97;border-radius:50%;color:var(--yellow);transform:rotate(-9deg);text-align:center;margin-right:1rem}
+.seal strong{font:700 2.7rem/.9 Georgia,serif;display:block}
+.seal span{font-size:.87rem}
+main{max-width:1152px;margin:auto;padding:1.25rem clamp(1rem,4vw,2rem) 2.5rem}
+.layout{display:grid;grid-template-columns:255px minmax(0,1fr);gap:1rem;align-items:start}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:clamp(1rem,3vw,1.65rem)}
+aside.panel{padding:1.1rem}
+.section-name{color:var(--jade);font-weight:760;font-size:.93rem}
+.progress-label{display:flex;justify-content:space-between;gap:.45rem;font-size:.92rem;font-weight:700}
+progress{width:100%;height:.62rem;border:0;border-radius:20px;overflow:hidden;background:#dfe9e0;display:block;margin:.55rem 0 1rem}
+progress::-webkit-progress-bar{background:#dfe9e0}
+progress::-webkit-progress-value{background:var(--jade)}
+progress::-moz-progress-bar{background:var(--jade)}
+.map{padding:.6rem 0}
+.map h3{font-size:.94rem;margin:0 0 .4rem}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.3rem}
+.grid button{padding:.35rem 0;border-radius:7px;font-size:.86rem;min-height:34px}
+.grid .filled{background:#daeee1}
+.grid .wrong{background:#fbe9e5;color:var(--bad)}
+.grid .right{background:#dcefe1;color:var(--good)}
+.grid button[aria-current]{outline:2px solid var(--jade);outline-offset:1px}
+.grid button:focus-visible{outline:3px solid #d28724;outline-offset:2px}
+.primary{background:var(--jade);color:white;border-color:var(--jade)}
+.primary:hover:not(:disabled){background:#064637;color:white}
+aside .primary{width:100%;margin-top:.75rem}
+h2{font-size:clamp(1.35rem,4vw,1.85rem);line-height:1.23;margin:.28rem 0 .5rem}
+.rule,.hint{color:var(--muted)}
+.rule{margin-bottom:1.1rem}
+.qtext{margin:.9rem 0;line-height:1.6;font-size:1.13rem}
+.prompt{padding:1rem;border-radius:12px;background:#edf4ec;margin:1rem 0}
+.prompt .qtext{margin:0}
+.prompt .qtext+.qtext{margin-top:.65rem}
+.key{display:inline-block;padding:.12rem .5rem;background:var(--yellow);border-radius:6px;font-size:.9rem;font-weight:780;margin-top:.75rem}
+.chunks{display:flex;flex-wrap:wrap;gap:.45rem;padding:0;margin:0;list-style:none}
+.chunks li{background:var(--paper);border:1px solid var(--line);padding:.3rem .55rem;border-radius:7px}
+label{font-weight:750;display:block;margin:.75rem 0 .3rem}
+input,textarea{display:block;width:100%;background:white;color:var(--ink);border:1px solid #96b0a3;border-radius:9px;padding:.7rem .8rem}
+textarea{resize:vertical;min-height:5.3rem}
+input[readonly],textarea[readonly]{background:#f5f6f1}
+.hint{font-size:.91rem;margin-top:.35rem}
+.actions{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.55rem;margin-top:1.2rem}
+.feedback{margin-top:.9rem;padding:.85rem;border:1px solid var(--line);border-radius:9px;background:#edf5ed;overflow-wrap:anywhere}
+.feedback p+p{margin-top:.4rem}
+.feedback.wrong{background:#fdf0eb;color:#652622;border-color:#e4b8ad}
+.summary{margin-bottom:1rem;background:#f8eac0}
+.summary ul{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:.7rem 0;padding-left:1.2rem}
+.summary .actions{justify-content:flex-start}
+dialog{max-width:min(91vw,420px);border:1px solid var(--line);border-radius:14px;padding:1.25rem;color:var(--ink);background:var(--paper)}
+dialog::backdrop{background:#102e2a99}
+dialog p{margin:.65rem 0}
+footer{padding:1rem;text-align:center;color:var(--muted);font-size:.88rem}
+[hidden]{display:none!important}
+@media(max-width:700px){.layout{grid-template-columns:1fr}.layout article{grid-row:1}.map{display:inline-block;vertical-align:top;padding:.5rem .2rem;width:100%}.grid{grid-template-columns:repeat(8,minmax(0,1fr))}.hero{padding-top:1.65rem;padding-bottom:1.8rem}.seal{min-width:85px;margin-right:0}.seal strong{font-size:2rem}.seal span{font-size:.75rem}}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><span class="brand">Lớp tiếng Anh · Mrs. Anh</span><a id="download" download="Writing_Quest_9_Mrs_Anh.html" href="./">Tải bản chơi offline</a></div>
+<div class="hero"><div><small>TIẾNG ANH 9 · GLOBAL SUCCESS</small><h1>Writing Quest 9</h1><p>Luyện tự luận qua chủ đề lễ hội, làng nghề và trải nghiệm.</p></div><div class="seal"><div><strong>33</strong><span>câu tự luận</span></div></div></div>
+</header>
+<main>
+<section id="summary" class="panel summary" aria-live="polite" hidden></section>
+<div class="layout">
+<aside class="panel" aria-label="Tiến độ và danh sách câu hỏi">
+<div class="progress-label"><span id="progressText">Đã làm</span><span id="count">0/33</span></div>
+<progress id="progress" aria-labelledby="progressText" max="33" value="0"></progress>
+<nav id="map" aria-label="Chọn câu hỏi"></nav>
+<button type="button" id="submit" class="primary">Nộp bài</button>
+</aside>
+<article class="panel" aria-labelledby="title">
+<p id="section" class="section-name"></p>
+<h2 id="title" tabindex="-1"></h2>
+<p id="rule" class="rule"></p>
+<div id="prompt" class="prompt"></div>
+<label for="answer" id="answerLabel">Bài làm của em</label>
+<div id="answerSlot"></div>
+<p class="hint" id="hint"></p>
+<div id="feedback" class="feedback" aria-live="polite" hidden></div>
+<div class="actions">
+<button type="button" id="prev">Câu trước</button><button type="button" id="next" class="primary">Câu tiếp theo</button>
+</div>
+</article>
+</div>
+</main>
+<footer id="storageNote">Tiến độ được lưu trên trình duyệt này khi trình duyệt cho phép.</footer>
+<dialog id="confirm"><form method="dialog"><h2 id="confirmTitle"></h2><p id="confirmText"></p><div class="actions"><button value="cancel" autofocus>Quay lại</button><button id="confirmAction" class="primary" value="accept">Xác nhận</button></div></form></dialog>
+<script>
+const words = [
+["During the village festival, visitors enjoyed a ___ programme featuring music, crafts, and traditional games.","CULTURE","cultural","Cần tính từ bổ nghĩa cho programme. Cultural nghĩa là thuộc về văn hoá."],
+["The overnight stay at the mountain village was a ___ experience for the visiting students.","MEMORY","memorable","Cần tính từ bổ nghĩa cho experience. Memorable nghĩa là đáng nhớ."],
+["The craft instructor encouraged students to find ___ ways to decorate their bamboo lanterns.","CREATE","creative","Cần tính từ bổ nghĩa cho ways. Creative ways là những cách làm sáng tạo."],
+["Although the bamboo strips kept breaking, the students worked ___ until they finished their baskets.","PATIENT","patiently","Cần trạng từ chỉ cách các bạn làm việc. Patiently nghĩa là một cách kiên nhẫn."],
+["Visitors listened ___ as village elders explained the meaning of the traditional ceremony.","RESPECT","respectfully","Respectfully là trạng từ bổ nghĩa cho listened, diễn tả việc lắng nghe với thái độ tôn trọng."],
+["Before her first performance, Mai spoke ___ to her partner because she was afraid of forgetting the steps.","NERVOUS","nervously","Nervously là trạng từ bổ nghĩa cho spoke, diễn tả cách Mai nói khi lo lắng."],
+["The children's ___ grew as they prepared for their first overnight camping trip.","EXCITE","excitement","Sau the children's cần danh từ làm chủ ngữ của grew. Excitement là sự háo hức."],
+["After successfully presenting her family history project, Hoa's ___ grew noticeably.","CONFIDENT","confidence","Sau Hoa's cần danh từ. Confidence là sự tự tin."],
+["After completing her first clay pot without help, Linh felt a deep sense of ___.","SATISFY","satisfaction","Cụm a sense of satisfaction nghĩa là cảm giác hài lòng."],
+["Volunteers have started a project for the careful ___ of the village's ancient stone carvings.","PRESERVE","preservation","Sau tính từ careful cần danh từ. Preservation of the carvings là việc bảo tồn các tác phẩm chạm khắc."],
+["The cook used salt as a natural ___ to keep the traditional pickled vegetables fresh for longer.","PRESERVE","preservative","Preservative là chất bảo quản. A natural preservative là một chất bảo quản tự nhiên."],
+["During the pottery workshop, Mai made a clear ___ of the artisan's hand movements and described them in her notebook.","OBSERVE","observation","Observation là danh từ chỉ việc hoặc điều quan sát được, ở đây nói về động tác tay của nghệ nhân."],
+["The villagers' annual ___ of the harvest festival includes preparing offerings and performing traditional songs.","OBSERVE","observance","Observance chỉ việc cử hành hoặc tuân giữ một lễ hay phong tục. Ở đây dân làng tổ chức lễ hội hằng năm."],
+["Making traditional drums has been Ms Lan's main ___ for twenty years, providing her family with a steady income.","OCCUPY","occupation","Occupation là nghề nghiệp. Công việc làm trống mang lại thu nhập đều đặn."],
+["The village guesthouse reached full ___ during the heritage festival, with guests staying in every room.","OCCUPY","occupancy","Full occupancy diễn tả tình trạng kín phòng."]
+];
+const chunks = [
+["all visitors / to stay / the guide / on the marked path / reminded","The guide reminded all visitors to stay on the marked path.","Cấu trúc remind + someone + to do something dùng để nhắc ai làm việc gì."],
+["still celebrates / explained / the harvest season / the festival organiser / why the village","The festival organiser explained why the village still celebrates the harvest season.","Sau explained why, dùng trật tự chủ ngữ rồi đến động từ. Still đặt trước celebrates."],
+["responded / sang a verse / with a different verse / one group / while another","One group sang a verse while another responded with a different verse.","While nối hai mệnh đề. Cụm respond with cho biết nhóm kia đáp lại bằng gì.","While another responded with a different verse, one group sang a verse.","One group responded with a different verse while another sang a verse.","While another sang a verse, one group responded with a different verse."],
+["learning about / should spend / traditional crafts / more time / younger students","Younger students should spend more time learning about traditional crafts.","Dùng spend + time + V-ing, ở đây là spend more time learning."],
+["more about / were excited / traditional folk songs / the students / to learn","The students were excited to learn more about traditional folk songs.","Dùng be excited + to V. Cụm learn more about nghĩa là tìm hiểu thêm về."],
+["ancient customs / preserving / are proud of / the local people / their village's","The local people are proud of preserving their village's ancient customs.","Sau giới từ of trong be proud of, dùng V-ing khi nói về hành động."]
+];
+const rewrites = [
+["The volunteers were distributing leaflets about the folk festival when the rain started.","OUT","The volunteers were ___ when the rain started.","handing out leaflets about the folk festival","Hand out hoặc give out đều có nghĩa là phát, phân phát. Sau were, giữ dạng V-ing.","giving out leaflets about the folk festival"],
+["The museum staff were investigating the cause of the damage to an old statue when the curator arrived.","INTO","The museum staff were ___ when the curator arrived.","looking into the cause of the damage to an old statue","Look into nghĩa là điều tra, xem xét. Were looking into giữ thì quá khứ tiếp diễn."],
+["The volunteers were installing the exhibition stands when the principal arrived.","UP","The volunteers were ___ when the principal arrived.","setting up the exhibition stands","Set up nghĩa là lắp đặt hoặc dựng lên. Set đổi thành setting sau were.","setting the exhibition stands up","putting up the exhibition stands","putting the exhibition stands up"],
+["It is a pity that I do not have enough time to interview my grandparents about the past.","WISH","I ___ enough time to interview my grandparents about the past.","wish I had","Diễn tả mong ước trái với hiện tại bằng wish + chủ ngữ + động từ ở quá khứ đơn. Have đổi thành had."],
+["I am sorry that I cannot perform in the village concert this weekend.","WISH","I ___ in the village concert this weekend.","wish I could perform","Dùng wish + chủ ngữ + could + động từ nguyên mẫu để diễn tả điều mình mong có thể làm."],
+["I am sorry that I do not understand the museum guide's explanation.","WISH","I ___ the museum guide's explanation.","wish I understood","Trong mệnh đề wish về hiện tại, dùng dạng quá khứ understood."],
+["This is my first taste of traditional rice cakes.","NEVER","I ___ before.","have never tasted traditional rice cakes","Dùng have never + V3 để nói mình chưa từng làm việc đó trước đây.","'ve never tasted traditional rice cakes","have never tried traditional rice cakes","'ve never tried traditional rice cakes"],
+["This is Lan's first dance in a traditional Xòe performance.","NEVER","Lan ___ before.","has never danced in a traditional Xòe performance","Lan đi với has. Sau never dùng quá khứ phân từ danced.","'s never danced in a traditional Xòe performance"],
+["Nam is conducting his first interview with a traditional musician.","NEVER","Nam ___ before.","has never conducted an interview with a traditional musician","Dùng has never + conducted. Cụm conduct an interview with nghĩa là thực hiện một cuộc phỏng vấn với.","'s never conducted an interview with a traditional musician","has never held an interview with a traditional musician","has never interviewed a traditional musician","'s never interviewed a traditional musician","'s never held an interview with a traditional musician"],
+["The workshop started producing this type of festival lantern in 2022 and still produces it today.","IN","This type of festival lantern has ___ 2022.","been in production since","In production nghĩa là đang được sản xuất. Dùng has been + cụm từ chỉ trạng thái + since + mốc bắt đầu."],
+["The town council began renovating the old market in 2023, and the work has not finished.","UNDER","The old market has ___ 2023.","been under renovation since","Under renovation nghĩa là đang được cải tạo. Since đi với mốc 2023."],
+["The museum began investigating the disappearance of a traditional drum in 2025, and the investigation is still ongoing.","UNDER","The disappearance of the traditional drum has ___ 2025.","been under investigation since","Under investigation nghĩa là đang được điều tra. Has been ... since cho thấy việc điều tra vẫn tiếp diễn."]
+];
+const groups = [
+  {name:"Dạng từ",from:0,to:15,rule:"Viết đúng dạng của từ cho sẵn. Chỉ điền MỘT từ."},
+  {name:"Sắp xếp câu",from:15,to:21,rule:"Dùng mỗi cụm đúng một lần. Viết cả câu, có chữ hoa và dấu câu."},
+  {name:"Viết lại câu",from:21,to:33,rule:"Chỉ điền phần còn thiếu. Giữ nguyên dạng của từ khoá và các từ bên ngoài chỗ trống."}
+];
+const questions = [
+  ...words.map(([prompt,key,answer,why])=>({type:0,prompt,key,answer,why,also:[]})),
+  ...chunks.map(([prompt,answer,why,...also])=>({type:1,prompt,answer,why,also})),
+  ...rewrites.map(([prompt,key,frame,answer,why,...also])=>({type:2,prompt,key,frame,answer,why,also}))
+];
+const $ = id => document.getElementById(id);
+const storageKey = "mrs-anh-writing-quest-9-v1";
+let state = {attempt:questions.map(()=>""),active:0,queue:questions.map((_,i)=>i),submitted:false};
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (saved && Array.isArray(saved.attempt) && saved.attempt.length===questions.length &&
+      saved.attempt.every(x=>typeof x==="string") && Array.isArray(saved.queue) &&
+      saved.queue.length && saved.queue.every(i=>Number.isInteger(i)&&i>=0&&i<questions.length) &&
+      saved.queue.includes(saved.active) && typeof saved.submitted==="boolean") state=saved;
+} catch {}
+function save(){
+  try {localStorage.setItem(storageKey,JSON.stringify(state));}
+  catch {$("storageNote").textContent="Trình duyệt này không lưu tiến độ. Hãy giữ trang mở khi đang làm bài.";}
+}
+function normalize(value){
+  return value.normalize("NFC").trim().toLowerCase().replace(/[’‘]/g,"'")
+    .replace(/\s+([,.!?])/g,"$1").replace(/,\s*/g,", ").replace(/[.!?]+$/,"").replace(/\bxòe\b/g,"xoe").replace(/\s+/g," ");
+}
+function matches(i, punctuation=true){
+  const q=questions[i], value=state.attempt[i].trim();
+  if(!value) return false;
+  if(q.type===0) return value.toLowerCase()===q.answer;
+  const equivalent=[q.answer,...q.also].some(answer=>(q.type===1 && !punctuation ? normalize(answer).replace(/,/g,"")===normalize(value).replace(/,/g,"") : normalize(answer)===normalize(value)));
+  if(q.type!==1||!punctuation||!equivalent) return equivalent;
+  return /^[A-Z]/.test(value) && /\.$/.test(value) && !/[.!?]{2}$/.test(value);
+}
+function misses(){return state.queue.filter(i=>!matches(i));}
+function element(tag,value,className){
+  const node=document.createElement(tag);
+  if(value) node.textContent=value;
+  if(className) node.className=className;
+  return node;
+}
+function renderMap(){
+  const completed=state.queue.filter(i=>state.attempt[i].trim()).length;
+  $("count").textContent=completed+"/"+state.queue.length;
+  $("progress").max=state.queue.length;
+  $("progress").value=completed;
+  $("submit").hidden=state.submitted;
+  const nav=$("map");
+  nav.replaceChildren();
+  for(const group of groups){
+    const indices=state.queue.filter(i=>i>=group.from&&i<group.to);
+    if(!indices.length) continue;
+    const box=element("section","","map"), grid=element("div","","grid");
+    box.append(element("h3",group.name),grid);
+    for(const i of indices){
+      const answered=Boolean(state.attempt[i].trim());
+      const b=element("button",String(i+1),state.submitted?(matches(i)?"right":"wrong"):answered?"filled":"");
+      const status=state.submitted?(matches(i)?"đúng":answered?"cần xem lại":"bỏ trống"):answered?"đã nhập":"chưa làm";
+      b.setAttribute("aria-label","Câu "+(i+1)+", "+status);
+      if(i===state.active)b.setAttribute("aria-current","true");
+      b.addEventListener("click",()=>go(i));
+      grid.append(b);
+    }
+    nav.append(box);
+  }
+}
+function renderQuestion(){
+  const i=state.active, q=questions[i], group=groups[q.type];
+  $("section").textContent=(state.queue.length===33?"Chặng "+(q.type+1)+" / 3":"Lượt luyện lại")+" · "+group.name;
+  $("title").textContent="Câu "+(i+1);
+  $("rule").textContent=group.rule;
+  const prompt=$("prompt");
+  prompt.replaceChildren();
+  if(q.type===1){
+    const ul=element("ul","","chunks");
+    q.prompt.split(" / ").forEach(part=>ul.append(element("li",part)));
+    ul.lang="en";prompt.append(ul);
+  }else{
+    const original=element("p",q.prompt.replace("___","__________"),"qtext");
+    original.lang="en";prompt.append(original);
+    if(q.frame){
+      const frame=element("p",q.frame.replace("___","__________"),"qtext");
+      frame.lang="en";prompt.append(frame);
+    }
+    const key=element("strong",q.key,"key");key.lang="en";prompt.append(key);
+  }
+  const control=element(q.type===0?"input":"textarea");
+  control.id="answer";control.lang="en";control.value=state.attempt[i];control.readOnly=state.submitted;
+  control.autocomplete="off";control.spellcheck=false;
+  control.setAttribute("autocapitalize","off");
+  control.setAttribute("autocorrect","off");
+  control.setAttribute("aria-describedby","hint");
+  control.addEventListener("input",()=>{
+    const hadAnswer=Boolean(state.attempt[i].trim());
+    state.attempt[i]=control.value;save();
+    if(hadAnswer!==Boolean(control.value.trim()))renderMap();
+  });
+  $("answerSlot").replaceChildren(control);
+  $("hint").textContent=q.type===0?"Nhập một từ tiếng Anh.":q.type===1?"Tự gõ lại cả câu tiếng Anh.":"Chỉ nhập các từ sẽ nằm trong chỗ trống.";
+  const position=state.queue.indexOf(i);
+  $("prev").disabled=position===0;
+  $("next").disabled=state.submitted&&position===state.queue.length-1;
+  $("next").textContent=position===state.queue.length-1?(state.submitted?"Hết lượt xem":"Nộp bài"):"Câu tiếp theo";
+  renderFeedback(i);
+}
+function fullSentence(q,answer){
+  return q.frame.replace("___",answer).replace(/ \x27/g,"'");
+}
+function renderFeedback(i){
+  const panel=$("feedback");
+  panel.replaceChildren();panel.hidden=!state.submitted;
+  if(!state.submitted)return;
+  const q=questions[i], right=matches(i), typed=state.attempt[i].trim();
+  panel.classList.toggle("wrong",!right);
+  let verdict=right?"Chính xác":typed?"Cần xem lại":"Em đã bỏ trống câu này";
+  if(!right && q.type===1 && matches(i,false)) verdict="Đúng trật tự từ. Hãy sửa chữ hoa hoặc dấu câu.";
+  panel.append(element("strong",verdict));
+  const model=element("p","Đáp án mẫu · ");
+  const answer=element("b",q.type===2?fullSentence(q,q.answer):q.answer);answer.lang="en";
+  model.append(answer);panel.append(model,element("p",q.why));
+  if(q.type===2 && q.also.length){
+    const alternatives=element("p");
+    alternatives.append("Cách khác được chấp nhận · ");
+    const example=element("span",q.also.join(" / "));example.lang="en";
+    alternatives.append(example);panel.append(alternatives);
+  }
+}
+function renderSummary(){
+  const summary=$("summary");
+  summary.hidden=!state.submitted;summary.replaceChildren();
+  if(!state.submitted)return;
+  const wrong=misses(), score=state.queue.length-wrong.length;
+  const heading=element("h2","Kết quả · "+score+"/"+state.queue.length+" câu đúng");
+  heading.tabIndex=-1;heading.id="resultTitle";summary.append(heading);
+  const breakdown=element("ul");
+  for(const group of groups){
+    const indices=state.queue.filter(i=>i>=group.from&&i<group.to);
+    if(indices.length)breakdown.append(element("li",group.name+" "+indices.filter(i=>matches(i)).length+"/"+indices.length));
+  }
+  summary.append(breakdown);
+  const buttons=element("div","","actions");
+  if(wrong.length){
+    const review=element("button","Xem câu cần sửa");review.onclick=()=>go(wrong[0]);
+    const retry=element("button","Luyện lại câu sai hoặc bỏ trống","primary");retry.onclick=()=>start(wrong);
+    buttons.append(review,retry);
+  }
+  const restart=element("button","Làm lại cả 33 câu");restart.onclick=()=>ask("Bắt đầu lượt mới?","Kết quả của lượt hiện tại sẽ được thay bằng lượt mới.","Làm lại",()=>start(questions.map((_,i)=>i)));
+  buttons.append(restart);summary.append(buttons);
+}
+function go(index){
+  state.active=index;save();renderMap();renderQuestion();$("title").focus();
+}
+function start(queue){
+  state={attempt:questions.map(()=>""),active:queue[0],queue,submitted:false};
+  renderSummary();go(state.active);
+}
+function ask(title,description,action,callback){
+  const d=$("confirm");
+  $("confirmTitle").textContent=title;$("confirmText").textContent=description;$("confirmAction").textContent=action;
+  d.returnValue="cancel";
+  d.addEventListener("close",()=>{if(d.returnValue==="accept")callback();},{once:true});
+  d.showModal();
+}
+function submit(){
+  const empty=state.queue.filter(i=>!state.attempt[i].trim()).length;
+  const grade=()=>{
+    state.submitted=true;save();renderSummary();renderMap();renderQuestion();$("resultTitle").focus();
+  };
+  if(empty)ask("Em còn "+empty+" câu bỏ trống","Em có thể quay lại làm tiếp hoặc nộp bài để xem kết quả.","Vẫn nộp bài",grade);
+  else grade();
+}
+$("prev").onclick=()=>go(state.queue[state.queue.indexOf(state.active)-1]);
+$("next").onclick=()=>{
+  const next=state.queue[state.queue.indexOf(state.active)+1];
+  if(next!==undefined)go(next);
+  else if(!state.submitted)submit();
+};
+$("submit").onclick=submit;
+if(location.protocol==="file:")$("download").hidden=true;
+else {
+  const download=$("download");
+  download.href=location.pathname;
+  download.addEventListener("click",async event=>{
+    event.preventDefault();
+    try {
+      const response=await fetch(location.pathname,{credentials:"same-origin"});
+      if(!response.ok)throw new Error("Download unavailable");
+      const url=URL.createObjectURL(await response.blob());
+      const link=element("a");
+      link.href=url;link.download=download.download;link.click();
+      setTimeout(()=>URL.revokeObjectURL(url),30000);
+    } catch {download.textContent="Chưa tải được. Bấm để thử lại.";}
+  });
+}
+renderSummary();renderMap();renderQuestion();
+</script>
+</body>
+</html>
